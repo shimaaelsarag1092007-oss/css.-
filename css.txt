@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة ويب بحثية - التكليف النهائي</title>
+    <!-- ربط ملف التنسيق الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>عنوان البحث: تطبيقات الإنترنت والمنصات الإلكترونية</h1>
+        <p class="subtitle">إعداد الطالبة: [اكتبي اسمك هنا] | إشراف: د / مها زغلول</p>
+        
+        <!-- أزرار التفاعل المطلوبة -->
+        <div class="buttons-container">
+            <button id="welcomeBtn" onclick="showWelcome()">اضغط للترحيب 👋</button>
+            <button id="themeBtn" onclick="toggleTheme()">تغيير وضع الألوان 🌓</button>
+        </div>
+
+        <!-- مكان ظهور رسالة الترحيب -->
+        <p id="welcomeMessage" class="welcome-box"></p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>مقدمة البحث</h2>
+            <p>
+                تُعد تطبيقات الإنترنت والمنصات الإلكترونية ركيزة أساسية في التحول الرقمي الحديث، حيث ساهمت في تسهيل الوصول إلى المعلومات وتطوير أساليب التعليم والتجارة والتواصل عبر الشبكة العنكبوتية.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>أهم المحاور والمفاهيم</h2>
+            <p>
+                يعتمد بناء مواقع الويب الحديثة على ثلاث تقنيات أساسية متكاملة:
+            </p>
+            <ul>
+                <li><strong>HTML:</strong> لبناء الهيكل الأساسي وعناصر الصفحة.</li>
+                <li><strong>CSS:</strong> لإضافة التنسيق البصري، الألوان، وتنظيم المسافات.</li>
+                <li><strong>JavaScript:</strong> لإضافة التفاعل والحيوية والاستجابة لأوامر المستخدم.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>مقارنة سريعة بين تقنيات الويب</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>التقنية</th>
+                        <th>الوظيفة الأساسية</th>
+                        <th>امتداد الملف</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>هيكلة المحتوى والنصوص</td>
+                        <td>.html</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>التصميم والتنسيق البصري</td>
+                        <td>.css</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>البرمجة والتفاعل مع الزائر</td>
+                        <td>.js</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - التكليف النهائي (Final Task)</p>
+    </footer>
+
+    <!-- كود JavaScript للتفاعل -->
+    <script>
+        // 1. دالة إظهار رسالة الترحيب (المتطلب الأساسي)
+        function showWelcome() {
+            const msgElement = document.getElementById("welcomeMessage");
+            msgElement.textContent = "أهلاً بكِ في صفحتي البحثية! نتمنى لكِ قراءة ممتعة ومفيدة 🌟";
+            msgElement.style.display = "block";
+        }
+
+        // 2. دالة تغيير لون الخلفية / الوضع الليلي (لمسة تفاعلية إضافية)
+        function toggleTheme() {
+            document.body.classList.toggle("dark-mode");
+        }
+    </script>
+
+</body>
+</html>
